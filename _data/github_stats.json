@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T14:40:46Z",
-  "last_updated_pretty": "November 29, 2026 at 14:40 UTC",
+  "last_updated": "2026-11-29T23:26:47Z",
+  "last_updated_pretty": "November 29, 2026 at 23:26 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,10 +15,10 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-11-29T10:42:13Z",
+      "html_url": "https://github.com/itsvrushabh/dhabatui",
+      "language": "Rust",
+      "name": "dhabatui",
+      "pushed_at": "2026-11-29T22:39:51Z",
       "stars": 0,
       "topics": []
     },
@@ -28,7 +28,17 @@
       "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
       "language": "JavaScript",
       "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-11-29T04:18:47Z",
+      "pushed_at": "2026-11-29T14:40:47Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-11-29T10:42:13Z",
       "stars": 0,
       "topics": []
     },
@@ -69,16 +79,6 @@
       "language": "Rust",
       "name": "rs-budget",
       "pushed_at": "2026-11-28T06:22:15Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/dhabatui",
-      "language": "Rust",
-      "name": "dhabatui",
-      "pushed_at": "2026-11-27T11:59:18Z",
       "stars": 0,
       "topics": []
     },
