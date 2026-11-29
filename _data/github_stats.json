@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T04:18:46Z",
-  "last_updated_pretty": "November 29, 2026 at 04:18 UTC",
+  "last_updated": "2026-11-29T14:40:46Z",
+  "last_updated_pretty": "November 29, 2026 at 14:40 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,10 +15,10 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/todo",
-      "language": "Rust",
-      "name": "todo",
-      "pushed_at": "2026-11-29T03:33:39Z",
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-11-29T10:42:13Z",
       "stars": 0,
       "topics": []
     },
@@ -28,7 +28,17 @@
       "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
       "language": "JavaScript",
       "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-11-28T23:03:01Z",
+      "pushed_at": "2026-11-29T04:18:47Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/todo",
+      "language": "Rust",
+      "name": "todo",
+      "pushed_at": "2026-11-29T03:33:39Z",
       "stars": 0,
       "topics": []
     },
@@ -39,16 +49,6 @@
       "language": "",
       "name": "ratatui",
       "pushed_at": "2026-11-28T20:43:59Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-11-28T10:38:54Z",
       "stars": 0,
       "topics": []
     },
