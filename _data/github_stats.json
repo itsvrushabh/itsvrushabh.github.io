@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T14:48:20Z",
-  "last_updated_pretty": "December 06, 2026 at 14:48 UTC",
+  "last_updated": "2026-12-06T23:42:18Z",
+  "last_updated_pretty": "December 06, 2026 at 23:42 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,10 +15,10 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-12-06T10:37:05Z",
+      "html_url": "https://github.com/itsvrushabh/dhabatui",
+      "language": "Rust",
+      "name": "dhabatui",
+      "pushed_at": "2026-12-06T22:39:58Z",
       "stars": 0,
       "topics": []
     },
@@ -28,7 +28,17 @@
       "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
       "language": "JavaScript",
       "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-06T04:38:30Z",
+      "pushed_at": "2026-12-06T14:48:21Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-12-06T10:37:05Z",
       "stars": 0,
       "topics": []
     },
@@ -79,16 +89,6 @@
       "language": "Shell",
       "name": "tmux",
       "pushed_at": "2026-11-30T05:18:15Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/dhabatui",
-      "language": "Rust",
-      "name": "dhabatui",
-      "pushed_at": "2026-11-29T22:39:51Z",
       "stars": 0,
       "topics": []
     },
