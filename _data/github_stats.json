@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T04:38:29Z",
-  "last_updated_pretty": "December 06, 2026 at 04:38 UTC",
+  "last_updated": "2026-12-06T14:48:20Z",
+  "last_updated_pretty": "December 06, 2026 at 14:48 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,10 +15,10 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/todo",
-      "language": "Rust",
-      "name": "todo",
-      "pushed_at": "2026-12-06T03:33:06Z",
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-12-06T10:37:05Z",
       "stars": 0,
       "topics": []
     },
@@ -28,17 +28,17 @@
       "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
       "language": "JavaScript",
       "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-05T23:33:44Z",
+      "pushed_at": "2026-12-06T04:38:30Z",
       "stars": 0,
       "topics": []
     },
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-12-05T10:57:15Z",
+      "html_url": "https://github.com/itsvrushabh/todo",
+      "language": "Rust",
+      "name": "todo",
+      "pushed_at": "2026-12-06T03:33:06Z",
       "stars": 0,
       "topics": []
     },
