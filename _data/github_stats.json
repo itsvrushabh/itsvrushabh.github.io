@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T02:48:30Z",
-  "last_updated_pretty": "December 14, 2026 at 02:48 UTC",
+  "last_updated": "2026-12-14T23:44:30Z",
+  "last_updated_pretty": "December 14, 2026 at 23:44 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,6 +15,46 @@
     {
       "description": "",
       "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-12-14T17:43:35Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "My default tmux config",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/tmux",
+      "language": "Shell",
+      "name": "tmux",
+      "pushed_at": "2026-12-14T11:41:43Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/rs-budget",
+      "language": "Rust",
+      "name": "rs-budget",
+      "pushed_at": "2026-12-14T06:44:08Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
+      "language": "JavaScript",
+      "name": "itsvrushabh.github.io",
+      "pushed_at": "2026-12-14T02:48:31Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
       "html_url": "https://github.com/itsvrushabh/dhabatui",
       "language": "Rust",
       "name": "dhabatui",
@@ -25,50 +65,10 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-12-13T16:15:38Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
-      "language": "JavaScript",
-      "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-13T07:09:08Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
       "html_url": "https://github.com/itsvrushabh/todo",
       "language": "Rust",
       "name": "todo",
       "pushed_at": "2026-12-13T03:32:54Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/rs-budget",
-      "language": "Rust",
-      "name": "rs-budget",
-      "pushed_at": "2026-12-07T06:46:53Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "My default tmux config",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/tmux",
-      "language": "Shell",
-      "name": "tmux",
-      "pushed_at": "2026-12-07T05:21:27Z",
       "stars": 0,
       "topics": []
     },
