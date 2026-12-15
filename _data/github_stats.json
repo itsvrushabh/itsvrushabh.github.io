@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T23:44:30Z",
-  "last_updated_pretty": "December 14, 2026 at 23:44 UTC",
+  "last_updated": "2026-12-15T17:22:12Z",
+  "last_updated_pretty": "December 15, 2026 at 17:22 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -12,6 +12,16 @@
     "html_url": "https://github.com/itsvrushabh"
   },
   "repos": [
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
+      "language": "JavaScript",
+      "name": "itsvrushabh.github.io",
+      "pushed_at": "2026-12-14T23:44:32Z",
+      "stars": 0,
+      "topics": []
+    },
     {
       "description": "",
       "forks": 0,
@@ -39,16 +49,6 @@
       "language": "Rust",
       "name": "rs-budget",
       "pushed_at": "2026-12-14T06:44:08Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
-      "language": "JavaScript",
-      "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-14T02:48:31Z",
       "stars": 0,
       "topics": []
     },
