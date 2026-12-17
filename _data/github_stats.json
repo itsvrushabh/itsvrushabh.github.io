@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T20:30:24Z",
-  "last_updated_pretty": "December 16, 2026 at 20:30 UTC",
+  "last_updated": "2026-12-17T03:44:57Z",
+  "last_updated_pretty": "December 17, 2026 at 03:44 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,20 +15,20 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-12-16T13:36:26Z",
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
+      "language": "JavaScript",
+      "name": "itsvrushabh.github.io",
+      "pushed_at": "2026-12-16T20:30:26Z",
       "stars": 0,
       "topics": []
     },
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
-      "language": "JavaScript",
-      "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-16T08:12:58Z",
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-12-16T13:36:26Z",
       "stars": 0,
       "topics": []
     },
