@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T02:39:41Z",
-  "last_updated_pretty": "December 20, 2026 at 02:39 UTC",
+  "last_updated": "2026-12-20T11:18:29Z",
+  "last_updated_pretty": "December 20, 2026 at 11:18 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,20 +15,30 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
-      "language": "JavaScript",
-      "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-19T20:40:20Z",
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
+      "language": "",
+      "name": "itsvrushabh",
+      "pushed_at": "2026-12-20T08:28:11Z",
       "stars": 0,
       "topics": []
     },
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh",
-      "language": "",
-      "name": "itsvrushabh",
-      "pushed_at": "2026-12-19T08:10:53Z",
+      "html_url": "https://github.com/itsvrushabh/todo",
+      "language": "Rust",
+      "name": "todo",
+      "pushed_at": "2026-12-20T03:32:58Z",
+      "stars": 0,
+      "topics": []
+    },
+    {
+      "description": "",
+      "forks": 0,
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
+      "language": "JavaScript",
+      "name": "itsvrushabh.github.io",
+      "pushed_at": "2026-12-20T02:39:42Z",
       "stars": 0,
       "topics": []
     },
@@ -59,16 +69,6 @@
       "language": "Rust",
       "name": "dhabatui",
       "pushed_at": "2026-12-13T22:35:26Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "description": "",
-      "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/todo",
-      "language": "Rust",
-      "name": "todo",
-      "pushed_at": "2026-12-13T03:32:54Z",
       "stars": 0,
       "topics": []
     },
