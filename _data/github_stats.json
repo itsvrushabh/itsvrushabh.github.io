@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T23:52:45Z",
-  "last_updated_pretty": "December 21, 2026 at 23:52 UTC",
+  "last_updated": "2026-12-22T04:40:13Z",
+  "last_updated_pretty": "December 22, 2026 at 04:40 UTC",
   "user": {
     "login": "itsvrushabh",
     "name": "Vrushabh Deshmukh",
@@ -15,20 +15,20 @@
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/laya_demo",
-      "language": "Python",
-      "name": "laya_demo",
-      "pushed_at": "2026-12-21T23:24:57Z",
+      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
+      "language": "JavaScript",
+      "name": "itsvrushabh.github.io",
+      "pushed_at": "2026-12-21T23:52:46Z",
       "stars": 0,
       "topics": []
     },
     {
       "description": "",
       "forks": 0,
-      "html_url": "https://github.com/itsvrushabh/itsvrushabh.github.io",
-      "language": "JavaScript",
-      "name": "itsvrushabh.github.io",
-      "pushed_at": "2026-12-21T13:42:49Z",
+      "html_url": "https://github.com/itsvrushabh/laya_demo",
+      "language": "Python",
+      "name": "laya_demo",
+      "pushed_at": "2026-12-21T23:24:57Z",
       "stars": 0,
       "topics": []
     },
