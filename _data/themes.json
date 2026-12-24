@@ -1,5 +1,24 @@
 [
   {
+    "id": "afterglow",
+    "name": "Afterglow",
+    "mode": "dark",
+    "accent": "#faa968",
+    "background": "#05182e",
+    "dark_background": "#031222",
+    "lighter_background": "#0a2540",
+    "foreground": "#f6dcac",
+    "bright_foreground": "#f6dcac",
+    "muted": "#2a6b78",
+    "selection": "#134e5a",
+    "green": "#028391",
+    "cyan": "#8cbfb8",
+    "blue": "#3f8f8a",
+    "magenta": "#3f8f8a",
+    "yellow": "#e97b3c",
+    "red": "#f85525"
+  },
+  {
     "id": "anduril-bluechip",
     "name": "Anduril Bluechip",
     "mode": "dark",
@@ -302,25 +321,6 @@
     "magenta": "#b48ead",
     "yellow": "#ebcb8b",
     "red": "#bf616a"
-  },
-  {
-    "id": "retro-82",
-    "name": "Retro 82",
-    "mode": "dark",
-    "accent": "#faa968",
-    "background": "#05182e",
-    "dark_background": "#031222",
-    "lighter_background": "#0a2540",
-    "foreground": "#f6dcac",
-    "bright_foreground": "#f6dcac",
-    "muted": "#2a6b78",
-    "selection": "#134e5a",
-    "green": "#028391",
-    "cyan": "#8cbfb8",
-    "blue": "#3f8f8a",
-    "magenta": "#3f8f8a",
-    "yellow": "#e97b3c",
-    "red": "#f85525"
   },
   {
     "id": "ristretto",

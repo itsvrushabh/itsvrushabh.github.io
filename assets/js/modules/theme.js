@@ -4,6 +4,7 @@
  */
 
 export const OMARCHY_THEMES = [
+  'afterglow',
   'anduril-bluechip',
   'catppuccin-latte',
   'catppuccin',
@@ -20,7 +21,6 @@ export const OMARCHY_THEMES = [
   'matte-black',
   'miasma',
   'nord',
-  'retro-82',
   'ristretto',
   'rose-pine',
   'solitude',

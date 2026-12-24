@@ -19,6 +19,23 @@
   color-scheme: dark;
 }
 
+[data-theme="afterglow"] {
+  --t-bg-deep: #031222;
+  --t-bg: #05182e;
+  --t-surface: #031222;
+  --t-surface-2: #0a2540;
+  --t-border-subtle: #0a2540;
+  --t-border-strong: #2a6b78;
+  --t-text: #f6dcac;
+  --t-text-secondary: #f6dcac;
+  --t-text-muted: #2a6b78;
+  --t-brand: #028391;
+  --t-brand-soft: color-mix(in srgb, #028391 16%, transparent);
+  --t-brand-ink: #0c0e10;
+  --t-selection: #134e5a;
+  color-scheme: dark;
+}
+
 [data-theme="anduril-bluechip"] {
   --t-bg-deep: #060707;
   --t-bg: #0a0b0c;
@@ -288,23 +305,6 @@
   --t-brand-soft: color-mix(in srgb, #a3be8c 16%, transparent);
   --t-brand-ink: #0c0e10;
   --t-selection: #434c5e;
-  color-scheme: dark;
-}
-
-[data-theme="retro-82"] {
-  --t-bg-deep: #031222;
-  --t-bg: #05182e;
-  --t-surface: #031222;
-  --t-surface-2: #0a2540;
-  --t-border-subtle: #0a2540;
-  --t-border-strong: #2a6b78;
-  --t-text: #f6dcac;
-  --t-text-secondary: #f6dcac;
-  --t-text-muted: #2a6b78;
-  --t-brand: #028391;
-  --t-brand-soft: color-mix(in srgb, #028391 16%, transparent);
-  --t-brand-ink: #0c0e10;
-  --t-selection: #134e5a;
   color-scheme: dark;
 }
 
