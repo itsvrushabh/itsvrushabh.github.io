@@ -133,6 +133,25 @@
     "red": "#D14D41"
   },
   {
+    "id": "giants",
+    "name": "Giants",
+    "mode": "dark",
+    "accent": "#97786d",
+    "background": "#27241f",
+    "dark_background": "#1d1b17",
+    "lighter_background": "#3d3a35",
+    "foreground": "#E1D5C2",
+    "bright_foreground": "#e9e0d1",
+    "muted": "#8a857a",
+    "selection": "#4f4840",
+    "green": "#cac4a2",
+    "cyan": "#d9dfb2",
+    "blue": "#97786d",
+    "magenta": "#c6a48e",
+    "yellow": "#fff2c8",
+    "red": "#b3826a"
+  },
+  {
     "id": "gruvbox",
     "name": "Gruvbox",
     "mode": "dark",
@@ -321,25 +340,6 @@
     "magenta": "#b48ead",
     "yellow": "#ebcb8b",
     "red": "#bf616a"
-  },
-  {
-    "id": "ristretto",
-    "name": "Ristretto",
-    "mode": "dark",
-    "accent": "#f38d70",
-    "background": "#2c2525",
-    "dark_background": "#211b1b",
-    "lighter_background": "#3d2f2a",
-    "foreground": "#e6d9db",
-    "bright_foreground": "#e6d9db",
-    "muted": "#72696a",
-    "selection": "#403e41",
-    "green": "#adda78",
-    "cyan": "#85dacc",
-    "blue": "#f38d70",
-    "magenta": "#a8a9eb",
-    "yellow": "#f9cc6c",
-    "red": "#fd6883"
   },
   {
     "id": "rose-pine",
